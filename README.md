@@ -1,6 +1,8 @@
 # Digital Workout Management System
 
-[![CI](https://github.com/matheusmartinez776/workout-management-web/actions/workflows/ci.yml/badge.svg)](https://github.com/matheusmartinez776/workout-management-web/actions/workflows/ci.yml)
+[![CI](https://github.com/matheus-martinez-oliveira/workout-management-web/actions/workflows/ci.yml/badge.svg)](https://github.com/matheus-martinez-oliveira/workout-management-web/actions/workflows/ci.yml)
+
+**Academic project date:** May 2025
 
 A responsive web application reconstructed with AI assistance from the academic Extension Project I report in Systems Analysis and Development at Anhanguera University. The original source code was unavailable.
 
